@@ -1,18 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:111827,60:1F2937,100:0A66C2&section=header&text=Adriaan%20van%20der%20Westhuizen&fontSize=38&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%7C%20Application%20Development%20Graduate&descSize=17&descAlignY=58&descColor=cbd5e1" width="100%" alt="Adriaan van der Westhuizen"/>
+<img src="assets/banner.svg" alt="Adriaan van der Westhuizen, Software Developer" width="100%"/>
 
-<img src="https://api.iconify.design/lucide:map-pin.svg?color=%230A66C2" width="16" height="16" alt=""/> Cape Town, South Africa
+<br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=githubpages&logoColor=white)](https://codera-class.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adriaan-van-der-westhuizen-bb076b33a)
-[![Email](https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:softdevadriaan05@outlook.com)
+<a href="https://codera-class.github.io/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="44"/></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/adriaan-van-der-westhuizen-bb076b33a"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44"/></a>
+&nbsp;
+<a href="mailto:softdevadriaan05@outlook.com"><img src="assets/btn-email.svg" alt="Email" height="44"/></a>
 
 </div>
 
 <br>
 
-## <img src="https://api.iconify.design/lucide:user-round.svg?color=%230A66C2" width="26" height="26" align="center" alt=""/> Profile
+## <img src="assets/icon-user.svg" width="32" height="32" align="center" alt=""/> Profile
 
 Application Development graduate bridging software engineering and project management. I build user-focused software with Python, Flask, React and SQL, and bring a disciplined, collaborative approach to every project.
 
@@ -20,87 +22,53 @@ Most recently, I completed my Work-Integrated Learning in the IT department at *
 
 <br>
 
-## <img src="https://api.iconify.design/lucide:code-xml.svg?color=%230A66C2" width="26" height="26" align="center" alt=""/> Technical Skills
+## <img src="assets/icon-code.svg" width="32" height="32" align="center" alt=""/> Skills
 
-<div align="center">
+<img src="assets/skills.svg" alt="Skills: Python, JavaScript, Java, SQL, HTML and CSS, Flask, React, Microsoft SQL Server, Web Development, Machine Learning, Business Analysis, Project Management, Problem Solving, Collaboration" width="100%"/>
 
-<img src="https://skillicons.dev/icons?i=python,flask,react,js,html,css,java&theme=light" alt="Core technologies"/>
-<img src="https://api.iconify.design/logos:microsoft-sql-server.svg" width="48" height="48" alt="Microsoft SQL Server"/>
+<details>
+<summary>Skills as text</summary>
 
-</div>
+- **Languages:** Python, JavaScript, Java (object-oriented), SQL, HTML & CSS
+- **Frameworks:** Flask, React
+- **Database:** Microsoft SQL Server
+- **Focus areas:** Web development, machine learning
+- **Professional:** Business analysis, project management, problem solving, collaboration
 
-<br>
-
-<table>
-<tr>
-<td width="25%" align="center"><img src="https://api.iconify.design/lucide:braces.svg?color=%230A66C2" width="30" alt=""/><br><b>Languages</b><br><sub>Python · JavaScript · Java (OOP) · SQL · HTML & CSS</sub></td>
-<td width="25%" align="center"><img src="https://api.iconify.design/lucide:layers.svg?color=%230A66C2" width="30" alt=""/><br><b>Frameworks</b><br><sub>Flask · React</sub></td>
-<td width="25%" align="center"><img src="https://api.iconify.design/lucide:database.svg?color=%230A66C2" width="30" alt=""/><br><b>Databases</b><br><sub>Microsoft SQL Server</sub></td>
-<td width="25%" align="center"><img src="https://api.iconify.design/lucide:brain-circuit.svg?color=%230A66C2" width="30" alt=""/><br><b>Focus Areas</b><br><sub>Web development · Machine learning</sub></td>
-</tr>
-</table>
-
-### Professional Skills
-
-<table>
-<tr>
-<td width="25%" align="center"><img src="https://api.iconify.design/lucide:chart-no-axes-combined.svg?color=%230A66C2" width="30" alt=""/><br><b>Business Analysis</b></td>
-<td width="25%" align="center"><img src="https://api.iconify.design/lucide:kanban.svg?color=%230A66C2" width="30" alt=""/><br><b>Project Management</b></td>
-<td width="25%" align="center"><img src="https://api.iconify.design/lucide:puzzle.svg?color=%230A66C2" width="30" alt=""/><br><b>Problem Solving</b></td>
-<td width="25%" align="center"><img src="https://api.iconify.design/lucide:users-round.svg?color=%230A66C2" width="30" alt=""/><br><b>Collaboration</b></td>
-</tr>
-</table>
+</details>
 
 <br>
 
-## <img src="https://api.iconify.design/lucide:folder-kanban.svg?color=%230A66C2" width="26" height="26" align="center" alt=""/> Selected Projects
+## <img src="assets/icon-folder.svg" width="32" height="32" align="center" alt=""/> Projects
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### Nexus
-**Wholesale Manager**
-
+### Nexus: Wholesale Manager
 Resource management system for a small wholesaler: products and stock, point-of-sale sales, customers, suppliers, and employee leave and clock in/out, with notifications.
 
-<img src="https://skillicons.dev/icons?i=spring,mysql,react,vite&theme=light" height="40" alt="Spring Boot, MySQL, React, Vite"/>
+<img src="assets/tech-nexus.svg" alt="Spring Boot, MySQL, React (Vite)" height="34"/>
 
-<sub>Group project</sub>
+*Group project*
 
-</td>
-<td width="33%" valign="top">
+---
 
-### Forge Fitness
-**Gym Website**
+### Forge Fitness: Gym Website
+Web application for a gym, accessible to the public, registered users, trainers and admins.
 
-Web application for a gym with tailored access for the public, registered users, trainers and admins.
+<img src="assets/tech-forge.svg" alt="React, Supabase" height="34"/>
 
-<img src="https://skillicons.dev/icons?i=react,supabase&theme=light" height="40" alt="React, Supabase"/>
+*Group project*
 
-<sub>Group project</sub>
+---
 
-</td>
-<td width="33%" valign="top">
+### Gaussian Mixture Model: Customer Segmentation
+Model that predicts mall customers' spending scores and segments them into categories.
 
-### Gaussian Mixture Model
-**Customer Segmentation**
+<img src="assets/tech-gmm.svg" alt="Machine Learning, Customer Segmentation" height="34"/>
 
-Machine learning model that predicts mall customers' spending scores and segments them into categories.
-
-<img src="https://skillicons.dev/icons?i=python&theme=light" height="40" alt="Python"/>
-
-<sub>Machine learning</sub>
-
-</td>
-</tr>
-</table>
-
-<!-- Add repo links under each project, e.g. [View repository](https://github.com/your-username/your-repo) -->
+*Machine learning project*
 
 <br>
 
-## <img src="https://api.iconify.design/lucide:briefcase-business.svg?color=%230A66C2" width="26" height="26" align="center" alt=""/> Experience
+## <img src="assets/icon-briefcase.svg" width="32" height="32" align="center" alt=""/> Experience
 
 **Vacation Student, Software Developer**
 Rheinmetall Denel Munition (RDM), IT Department &nbsp;|&nbsp; Jul 2026 – Nov 2026
@@ -110,25 +78,11 @@ Rheinmetall Denel Munition (RDM), IT Department &nbsp;|&nbsp; Jul 2026 – Nov 2
 
 <br>
 
-## <img src="https://api.iconify.design/lucide:graduation-cap.svg?color=%230A66C2" width="26" height="26" align="center" alt=""/> Education
+## <img src="assets/icon-cap.svg" width="32" height="32" align="center" alt=""/> Education
 
 **Diploma in ICT for Application Development**
 Cape Peninsula University of Technology &nbsp;|&nbsp; 2024 – 2026 (completed)
 
 <br>
 
-## <img src="https://api.iconify.design/lucide:activity.svg?color=%230A66C2" width="26" height="26" align="center" alt=""/> GitHub Activity
-
-<div align="center">
-
-<!-- Replace YOUR-GITHUB-USERNAME with your actual username -->
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=transparent&hide_border=true&icon_color=0A66C2" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=transparent&hide_border=true" alt="Top languages"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0A66C2,60:1F2937,100:111827&section=footer&text=Open%20to%20opportunities%20in%20software%20development&fontSize=17&fontColor=ffffff&fontAlignY=68" width="100%" alt="Open to opportunities in software development"/>
-
-</div>
+<img src="assets/footer.svg" alt="Open to opportunities in software development" width="100%"/>
