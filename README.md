@@ -1,42 +1,134 @@
-<img src = "Grey Minimalist Corporate Personal Profile LinkedIn Banner.jpg">
-<h1 align = "center">ADRIAAN VAN DER WESTHUIZEN</h1>
-<h3 align = "center" color = "lightblue"> CAPE TOWN</h3>
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:111827,60:1F2937,100:0A66C2&section=header&text=Adriaan%20van%20der%20Westhuizen&fontSize=38&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%7C%20Application%20Development%20Graduate&descSize=17&descAlignY=58&descColor=cbd5e1" width="100%" alt="Adriaan van der Westhuizen"/>
 
-<p>
-  EXPLORE MORE OF ME :
-  <a href = "https://codera-class.github.io/" >ADRIAAN van der Westhuizen</a>
-</p>
+<img src="https://api.iconify.design/lucide:map-pin.svg?color=%230A66C2" width="16" height="16" alt=""/> Cape Town, South Africa
 
-<h2> Application Development graduate bridging software engineering and project management. Equipped with a strong foundation in Python, Flask, React, and SQL, I bring a disciplined approach to problem solving and collaboration. Passionate about leveraging technical expertise and project coordination to deliver efficient, user focused software solutions in a dynamic development role.</h2>
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=githubpages&logoColor=white)](https://codera-class.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adriaan-van-der-westhuizen-bb076b33a)
+[![Email](https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:softdevadriaan05@outlook.com)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/adriaan-vdw-a013b1334/"> LINKEDIN (student)</a>
-<h3 align="left">Tech Stack</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+</div>
 
+<br>
 
-<p>
-  <h3>
-</p>
-<p>
-  <img  align = "left" src = "https://www.svgrepo.com/show/383083/pc-monitor-screen.svg" width="45" height="45" />
-  <h5>PC SPECS</h5>
-<hr/>
-  CPU = "Ryzen 5 1600x" <br>
-  Motherboard = "MSI A 320 pro- max"<br>
-  RAM = "16gb"<br>
-  GPU = "GTX 1660 super 6gb"<br>
-  PSU = "650w Gold plus"<br>
-  Case = "Coolermaster cube mesh" <br>
-  <hr/>
-  <p>
-     <img  align = "left" src = "https://www.svgrepo.com/show/383083/pc-monitor-screen.svg" width="45" height="45" />
-    <h6>laptop</h6>
-    Model name = "ACER " <br>
-    CPU = "Intel I5 13th Gen"<br>
-    RAM = "12gb"
-  </p>
-</p>
+## <img src="https://api.iconify.design/lucide:user-round.svg?color=%230A66C2" width="26" height="26" align="center" alt=""/> Profile
 
+Application Development graduate bridging software engineering and project management. I build user-focused software with Python, Flask, React and SQL, and bring a disciplined, collaborative approach to every project.
+
+Most recently, I completed my Work-Integrated Learning in the IT department at **Rheinmetall Denel Munition (RDM)**, gaining hands-on experience in project management and business analysis while contributing to the improvement of business operations.
+
+<br>
+
+## <img src="https://api.iconify.design/lucide:code-xml.svg?color=%230A66C2" width="26" height="26" align="center" alt=""/> Technical Skills
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,flask,react,js,html,css,java&theme=light" alt="Core technologies"/>
+<img src="https://api.iconify.design/logos:microsoft-sql-server.svg" width="48" height="48" alt="Microsoft SQL Server"/>
+
+</div>
+
+<br>
+
+<table>
+<tr>
+<td width="25%" align="center"><img src="https://api.iconify.design/lucide:braces.svg?color=%230A66C2" width="30" alt=""/><br><b>Languages</b><br><sub>Python · JavaScript · Java (OOP) · SQL · HTML & CSS</sub></td>
+<td width="25%" align="center"><img src="https://api.iconify.design/lucide:layers.svg?color=%230A66C2" width="30" alt=""/><br><b>Frameworks</b><br><sub>Flask · React</sub></td>
+<td width="25%" align="center"><img src="https://api.iconify.design/lucide:database.svg?color=%230A66C2" width="30" alt=""/><br><b>Databases</b><br><sub>Microsoft SQL Server</sub></td>
+<td width="25%" align="center"><img src="https://api.iconify.design/lucide:brain-circuit.svg?color=%230A66C2" width="30" alt=""/><br><b>Focus Areas</b><br><sub>Web development · Machine learning</sub></td>
+</tr>
+</table>
+
+### Professional Skills
+
+<table>
+<tr>
+<td width="25%" align="center"><img src="https://api.iconify.design/lucide:chart-no-axes-combined.svg?color=%230A66C2" width="30" alt=""/><br><b>Business Analysis</b></td>
+<td width="25%" align="center"><img src="https://api.iconify.design/lucide:kanban.svg?color=%230A66C2" width="30" alt=""/><br><b>Project Management</b></td>
+<td width="25%" align="center"><img src="https://api.iconify.design/lucide:puzzle.svg?color=%230A66C2" width="30" alt=""/><br><b>Problem Solving</b></td>
+<td width="25%" align="center"><img src="https://api.iconify.design/lucide:users-round.svg?color=%230A66C2" width="30" alt=""/><br><b>Collaboration</b></td>
+</tr>
+</table>
+
+<br>
+
+## <img src="https://api.iconify.design/lucide:folder-kanban.svg?color=%230A66C2" width="26" height="26" align="center" alt=""/> Selected Projects
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### Nexus
+**Wholesale Manager**
+
+Resource management system for a small wholesaler: products and stock, point-of-sale sales, customers, suppliers, and employee leave and clock in/out, with notifications.
+
+<img src="https://skillicons.dev/icons?i=spring,mysql,react,vite&theme=light" height="40" alt="Spring Boot, MySQL, React, Vite"/>
+
+<sub>Group project</sub>
+
+</td>
+<td width="33%" valign="top">
+
+### Forge Fitness
+**Gym Website**
+
+Web application for a gym with tailored access for the public, registered users, trainers and admins.
+
+<img src="https://skillicons.dev/icons?i=react,supabase&theme=light" height="40" alt="React, Supabase"/>
+
+<sub>Group project</sub>
+
+</td>
+<td width="33%" valign="top">
+
+### Gaussian Mixture Model
+**Customer Segmentation**
+
+Machine learning model that predicts mall customers' spending scores and segments them into categories.
+
+<img src="https://skillicons.dev/icons?i=python&theme=light" height="40" alt="Python"/>
+
+<sub>Machine learning</sub>
+
+</td>
+</tr>
+</table>
+
+<!-- Add repo links under each project, e.g. [View repository](https://github.com/your-username/your-repo) -->
+
+<br>
+
+## <img src="https://api.iconify.design/lucide:briefcase-business.svg?color=%230A66C2" width="26" height="26" align="center" alt=""/> Experience
+
+**Vacation Student, Software Developer**
+Rheinmetall Denel Munition (RDM), IT Department &nbsp;|&nbsp; Jul 2026 – Nov 2026
+
+- Completed Work-Integrated Learning as part of my diploma, contributing to the improvement of business operations
+- Gained experience in project management and business analysis
+
+<br>
+
+## <img src="https://api.iconify.design/lucide:graduation-cap.svg?color=%230A66C2" width="26" height="26" align="center" alt=""/> Education
+
+**Diploma in ICT for Application Development**
+Cape Peninsula University of Technology &nbsp;|&nbsp; 2024 – 2026 (completed)
+
+<br>
+
+## <img src="https://api.iconify.design/lucide:activity.svg?color=%230A66C2" width="26" height="26" align="center" alt=""/> GitHub Activity
+
+<div align="center">
+
+<!-- Replace YOUR-GITHUB-USERNAME with your actual username -->
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=transparent&hide_border=true&icon_color=0A66C2" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=transparent&hide_border=true" alt="Top languages"/>
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0A66C2,60:1F2937,100:111827&section=footer&text=Open%20to%20opportunities%20in%20software%20development&fontSize=17&fontColor=ffffff&fontAlignY=68" width="100%" alt="Open to opportunities in software development"/>
+
+</div>
