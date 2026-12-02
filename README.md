@@ -8,13 +8,7 @@
   <a href = "https://codera-class.github.io/" >ADRIAAN van der Westhuizen</a>
 </p>
 
-<h2> I am a 3rd year Application Development Student who has a
-love for designing and creating solutions to corporate
-problems. I like to explore and learn more technologies. I am in
-need for Work Integrated Learning to finish my studies.
-Currently I like creating cool projects using React and I am
-studying the ways of machine learning. More precise, data
-analysis and predictions.</h2>
+<h2> Application Development graduate bridging software engineering and project management. Equipped with a strong foundation in Python, Flask, React, and SQL, I bring a disciplined approach to problem solving and collaboration. Passionate about leveraging technical expertise and project coordination to deliver efficient, user focused software solutions in a dynamic development role.</h2>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
