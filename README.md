@@ -16,7 +16,7 @@
 
 ## <img src="assets/icon-user.svg" width="32" height="32" align="center" alt=""/> Profile
 
-Application Development graduate bridging software engineering and project management. I build user-focused software with Python, Flask, React and SQL, and bring a disciplined, collaborative approach to every project.
+Application Development graduate bridging software engineering and project management. I build user-focused software with Python Flask , Html , CSS , JS and SQL, and bring a disciplined, collaborative approach to every project.
 
 Most recently, I completed my Work-Integrated Learning in the IT department at **Rheinmetall Denel Munition (RDM)**, gaining hands-on experience in project management and business analysis while contributing to the improvement of business operations.
 
@@ -26,16 +26,7 @@ Most recently, I completed my Work-Integrated Learning in the IT department at *
 
 <img src="assets/skills.svg" alt="Skills: Python, JavaScript, Java, SQL, HTML and CSS, Flask, React, Microsoft SQL Server, Web Development, Machine Learning, Business Analysis, Project Management, Problem Solving, Collaboration" width="100%"/>
 
-<details>
-<summary>Skills as text</summary>
 
-- **Languages:** Python, JavaScript, Java (object-oriented), SQL, HTML & CSS
-- **Frameworks:** Flask, React
-- **Database:** Microsoft SQL Server
-- **Focus areas:** Web development, machine learning
-- **Professional:** Business analysis, project management, problem solving, collaboration
-
-</details>
 
 <br>
 
